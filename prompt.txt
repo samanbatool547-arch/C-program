@@ -1,0 +1,12 @@
+Student Skill Exchange System
+NetBeans Project built for University of Lahore (Sargodha Campus)
+BS.SE 3rd Semester - Object Oriented Programming
+Submitted By: Saman, Zainab, Ayesha
+Supervised By: Mam Neeli Khan
+
+Features:
+- Complete NetBeans IDE compatibility
+- 11 Fully Connected Java Swing screens
+- Modern Theme: Deep Navy Blue, Soft Lavender, Pure White, Light Grey, Muted Purple
+- OOP Architecture: Encapsulation, Inheritance (User -> Student), Polymorphism, ArrayLists, File I/O
+- Preloaded sample data across all required categories (Programming, CS, Creative, Other)
